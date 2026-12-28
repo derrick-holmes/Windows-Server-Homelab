@@ -16,7 +16,7 @@ A Windows Server 2025 domain I'm building at home to practice system administrat
 - User creation failed because I was signed in without the right permissions. I switched to the domain admin account and ran it again.
 - My first disable script said it worked even when the person didn't exist, so I added a check.
 - Join a Windows 11 computer to the domain
+- Group Policy
 
 # Next
-- Group Policy
 - Backup and restore
