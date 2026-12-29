@@ -14,12 +14,14 @@ A Windows Server 2025 domain I'm building at home to practice system administrat
 - **New-Employees.ps1** creates 50 test users in their own OU
 - **Disable-Employee.ps1** looks up an employee and disables their account
 - **Enable-Employee.ps1** looks up an employee and turns their account back on
+- **Disable-AutoLogon.ps1** turns off automatic sign-in left over from setup, removes any saved password and disables the extra account
 
 ## What I ran into
 - User creation failed because I was signed in without the right permissions. I switched to the domain admin account and ran it again.
 - My first disable script said it worked even when the person didn't exist, so I added a check.
 - The Windows 11 clock was about 8 minutes behind, so I fixed it before joining the domain, since logins can fail when clocks don't match.
 - A deleted user could still sign in to a computer he'd used before, but couldn't reach the server. That showed me why offboarding takes more than removing an account.
+- The server was signing itself in with an account left over from setup. I turned that off and disabled the account.
 
 ## Next
 - Server backup and restore
