@@ -36,4 +36,4 @@ I tested it by setting a 5-attempt lockout policy, locking out a test account
 from a domain-joined Windows 11 VM, confirming the report caught it, and then
 unlocking the account with PowerShell.
 
-![Health report](Lab Health 1.png)
+![Health report](Lab%20Health%201.png)
