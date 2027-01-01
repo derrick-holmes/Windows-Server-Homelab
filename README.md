@@ -22,9 +22,7 @@ A Windows Server 2025 domain I'm building at home to practice system administrat
 - The Windows 11 clock was about 8 minutes behind, so I fixed it before joining the domain, since logins can fail when clocks don't match.
 - A deleted user could still sign in to a computer he'd used before, but couldn't reach the server. That showed me why offboarding takes more than removing an account.
 - The server was signing itself in with an account left over from setup. I turned that off and disabled the account.
-
-## Next
-- Server backup and restore
+  
 
 ## Domain Controller Health Report
 
@@ -37,3 +35,6 @@ from a domain-joined Windows 11 VM, confirming the report caught it, and then
 unlocking the account with PowerShell.
 
 ![Health report](Lab%20Health%201.png)
+
+## Next
+- Server backup and restore
