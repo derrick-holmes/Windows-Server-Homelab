@@ -25,3 +25,15 @@ A Windows Server 2025 domain I'm building at home to practice system administrat
 
 ## Next
 - Server backup and restore
+
+## Domain Controller Health Report
+
+`Get-LabHealth.ps1` checks a domain controller and builds an HTML report
+showing uptime, key services (AD DS, DNS, Netlogon), disk space, locked-out
+accounts and the domain lockout limit.
+
+I tested it by setting a 5-attempt lockout policy, locking out a test account
+from a domain-joined Windows 11 VM, confirming the report caught it, and then
+unlocking the account with PowerShell.
+
+![Health report](Lab Health 1.png)
